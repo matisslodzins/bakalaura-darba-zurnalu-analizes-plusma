@@ -1,0 +1,1 @@
+# bakalaura-darba-zurnalu-analizes-plusma
