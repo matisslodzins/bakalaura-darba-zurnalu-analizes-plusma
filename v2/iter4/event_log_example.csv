@@ -1,0 +1,21 @@
+case_id,activity,timestamp,user,ip,host,share,result
+/srv/samba/DATA/01_Marketings/budget.xlsx,openat,2026-04-02 10:15:00.000,user_001,192.168.1.10,laptop-001,01_Marketings,success
+/srv/samba/DATA/01_Marketings/budget.xlsx,close,2026-04-02 10:15:05.100,user_001,192.168.1.10,laptop-001,01_Marketings,success
+/srv/samba/DATA/01_Marketings/campaigns,openat,2026-04-02 10:16:00.000,user_001,192.168.1.10,laptop-001,01_Marketings,success
+/srv/samba/DATA/01_Marketings/campaigns/Q2_2026.pptx,create_file,2026-04-02 10:16:30.200,user_001,192.168.1.10,laptop-001,01_Marketings,success
+/srv/samba/DATA/01_Marketings/campaigns,close,2026-04-02 10:17:00.000,user_001,192.168.1.10,laptop-001,01_Marketings,success
+/srv/samba/DATA/02_Gramatvediba/invoices,openat,2026-04-02 11:20:00.000,user_002,192.168.1.20,desktop-002,02_Gramatvediba,success
+/srv/samba/DATA/02_Gramatvediba/invoices/2026_april.xlsx,openat,2026-04-02 11:20:05.000,user_002,192.168.1.20,desktop-002,02_Gramatvediba,success
+/srv/samba/DATA/02_Gramatvediba/invoices/2026_april.xlsx,close,2026-04-02 11:35:10.500,user_002,192.168.1.20,desktop-002,02_Gramatvediba,success
+/srv/samba/DATA/02_Gramatvediba/reports,openat,2026-04-02 12:00:00.000,user_005,192.168.1.25,laptop-005,02_Gramatvediba,success
+/srv/samba/DATA/02_Gramatvediba/reports/monthly.csv,create_file,2026-04-02 12:05:15.300,user_005,192.168.1.25,laptop-005,02_Gramatvediba,success
+/srv/samba/DATA/03_IT/servers,openat,2026-04-02 14:00:00.000,user_003,192.168.1.30,workstation-003,03_IT,success
+/srv/samba/DATA/03_IT/servers/backup_2026.log,openat,2026-04-02 14:00:10.000,user_003,192.168.1.30,workstation-003,03_IT,success
+/srv/samba/DATA/03_IT/servers/backup_2026.log,close,2026-04-02 14:15:20.800,user_003,192.168.1.30,workstation-003,03_IT,success
+/srv/samba/DATA/03_IT/configs,openat,2026-04-02 15:00:00.000,user_006,192.168.1.35,server-006,03_IT,success
+/srv/samba/DATA/03_IT/configs/network.conf,renameat,2026-04-02 15:05:00.100,user_006,192.168.1.35,server-006,03_IT,success
+/srv/samba/DATA/00_KopejaMape/shared_docs,openat,2026-04-02 09:00:00.000,user_001,192.168.1.10,laptop-001,00_KopejaMape,success
+/srv/samba/DATA/00_KopejaMape/shared_docs/guide.pdf,openat,2026-04-02 09:00:05.000,user_001,192.168.1.10,laptop-001,00_KopejaMape,success
+/srv/samba/DATA/00_KopejaMape/shared_docs/guide.pdf,close,2026-04-02 09:10:30.200,user_001,192.168.1.10,laptop-001,00_KopejaMape,success
+/srv/samba/DATA/00_KopejaMape/shared_docs,openat,2026-04-02 10:30:00.000,user_004,192.168.1.15,laptop-004,00_KopejaMape,success
+/srv/samba/DATA/00_KopejaMape/announcements/news.txt,create_file,2026-04-02 10:35:00.500,user_004,192.168.1.15,laptop-004,00_KopejaMape,success

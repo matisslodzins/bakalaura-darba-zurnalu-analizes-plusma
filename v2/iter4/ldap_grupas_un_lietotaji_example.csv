@@ -1,0 +1,10 @@
+,grupa,lietotajs_dn,,,
+00_KopejaMape,visi_lietotaji,uid=user_001,ou=users,dc=example,dc=com
+00_KopejaMape,visi_lietotaji,uid=user_002,ou=users,dc=example,dc=com
+00_KopejaMape,visi_lietotaji,uid=user_003,ou=users,dc=example,dc=com
+01_Marketings,marketings,uid=user_001,ou=users,dc=example,dc=com
+01_Marketings,marketings,uid=user_004,ou=users,dc=example,dc=com
+02_Gramatvediba,gramatvediba,uid=user_002,ou=users,dc=example,dc=com
+02_Gramatvediba,gramatvediba,uid=user_005,ou=users,dc=example,dc=com
+03_IT,it_komanda,uid=user_003,ou=users,dc=example,dc=com
+03_IT,it_komanda,uid=user_006,ou=users,dc=example,dc=com
